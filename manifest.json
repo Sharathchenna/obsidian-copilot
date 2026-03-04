@@ -1,0 +1,10 @@
+{
+  "id": "codex-vault-chat",
+  "name": "Codex Vault Chat",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Chat with markdown, text, DOCX, and PDF content in your vault using Codex CLI OAuth.",
+  "author": "sharathchenna",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}

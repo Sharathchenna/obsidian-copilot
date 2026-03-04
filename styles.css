@@ -1,0 +1,63 @@
+.codex-vault-chat-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 8px;
+  padding: 8px;
+}
+
+.codex-vault-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.codex-vault-chat-status {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.codex-vault-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.codex-vault-chat-message {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 8px;
+  white-space: pre-wrap;
+}
+
+.codex-vault-chat-user {
+  background: var(--background-primary-alt);
+}
+
+.codex-vault-chat-assistant {
+  background: var(--background-secondary);
+}
+
+.codex-vault-chat-input {
+  width: 100%;
+  resize: vertical;
+}
+
+.codex-vault-chat-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.codex-vault-chat-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  align-items: center;
+}
+
+.codex-vault-chat-source-link {
+  font-size: 12px;
+}
